@@ -168,7 +168,7 @@ export function EnrollmentForm() {
                     id="childAge"
                     name="childAge"
                     type="number"
-                    min="12"
+                    min="0"
                     max="36"
                     value={formData.childAge}
                     onChange={handleChange}

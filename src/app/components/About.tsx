@@ -27,8 +27,7 @@ export function About() {
           <div className="mt-8 bg-gradient-to-r from-green-50 via-blue-50 to-green-50 p-8 rounded-2xl">
             <h3 className="text-2xl mb-4 text-green-700">Godziny otwarcia</h3>
             <p className="text-gray-700">
-              <strong>Poniedziałek - Piątek:</strong> 7:00 - 18:00<br />
-              <strong>Wiek dzieci:</strong> 1-3 lata
+              <strong>Poniedziałek - Piątek:</strong> 6:30 - 17:00
             </p>
           </div>
         </div>

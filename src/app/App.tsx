@@ -5,6 +5,7 @@ import { Features } from './components/Features';
 import { Location } from './components/Location';
 import { Contact } from './components/Contact';
 import { EnrollmentForm } from './components/EnrollmentForm';
+import { Downloads } from './components/Downloads';
 import { Footer } from './components/Footer';
 import { ComingSoon } from './components/ComingSoon';
 
@@ -26,6 +27,7 @@ export default function App() {
       <Location />
       <Contact />
       <EnrollmentForm />
+      <Downloads />
       <Footer />
     </div>
   );

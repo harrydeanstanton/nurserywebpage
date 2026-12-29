@@ -13,8 +13,7 @@ export function Hero() {
             Witamy w Żłobku Cypisek
           </h2>
           <p className="text-xl text-gray-700 mb-8">
-            Profesjonalna opieka nad dziećmi w ciepłej i bezpiecznej atmosferze. 
-            Zapewniamy rozwój, zabawę i edukację dla najmłodszych.
+            Profesjonalna opieka nad dziećmi do 3 roku życia w ciepłej i bezpiecznej atmosferze.
           </p>
           <button 
             onClick={scrollToForm}

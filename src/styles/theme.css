@@ -135,6 +135,8 @@
 
   html {
     font-size: var(--font-size);
+    /* Keep section headings clear of the sticky header */
+    scroll-padding-top: 4rem;
   }
 
   h1 {

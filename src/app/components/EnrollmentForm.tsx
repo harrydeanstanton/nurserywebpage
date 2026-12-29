@@ -9,6 +9,15 @@ import { Toaster } from './ui/sonner';
 import emailjs from '@emailjs/browser';
 import { emailjsConfig } from '../../config/emailjs';
 
+// Printable form. The link is shown only when this file exists.
+const printableForm = Object.values(
+  import.meta.glob<string>('../../assets/do-pobrania/Formularz zgłoszeniowy.pdf', {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  })
+)[0];
+
 export function EnrollmentForm() {
   const [formData, setFormData] = useState({
     parentName: '',
@@ -118,8 +127,21 @@ export function EnrollmentForm() {
               Zapisz swoje dziecko
             </h2>
             <p className="text-gray-600">
-              Wypełnij formularz, a my skontaktujemy się z Tobą, aby umówić wizytę i omówić szczegóły
+              Wypełnij krótki formularz kontaktowy, a my skontaktujemy się z Tobą, aby umówić wizytę i omówić szczegóły.
             </p>
+            {printableForm && (
+              <p className="mt-2 text-gray-600">
+                Chcesz od razu zapisać dziecko?{' '}
+                <a
+                  href={printableForm}
+                  download="Formularz zgłoszeniowy.pdf"
+                  className="font-medium text-green-700 underline underline-offset-4 hover:text-green-800"
+                >
+                  Pobierz pełny formularz zgłoszeniowy (PDF)
+                </a>
+                , wydrukuj go i wypełnij. Następnie możesz go zeskanować i wysłać na nasz adres email lub dostarczyć osobiście.
+              </p>
+            )}
           </div>
 
           <form onSubmit={handleSubmit} className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-2xl shadow-lg">

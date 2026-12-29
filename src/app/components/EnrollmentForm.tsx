@@ -57,24 +57,16 @@ export function EnrollmentForm() {
         phone: formData.phone,
         email: formData.email,
         message: formData.message || 'Brak dodatkowych informacji',
-        to_email: 'jancukier@gmail.com', // Recipient email
+        to_email: 'zbaska.karolina@gmail.com', // Recipient email
       };
 
-      console.log('Sending email with params:', {
-        serviceId: emailjsConfig.serviceId,
-        templateId: emailjsConfig.templateId,
-        templateParams
-      });
-
       // Send email using EmailJS
-      const response = await emailjs.send(
+      await emailjs.send(
         emailjsConfig.serviceId,
         emailjsConfig.templateId,
         templateParams,
         emailjsConfig.publicKey
       );
-
-      console.log('Email sent successfully:', response);
 
       toast.success('Dziękujemy za zgłoszenie!', {
         description: 'Skontaktujemy się z Państwem w ciągu 24 godzin.'

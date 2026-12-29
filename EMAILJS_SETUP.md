@@ -42,7 +42,7 @@ Dodatkowe informacje:
 To zgłoszenie zostało wysłane z formularza na stronie żłobka.
 ```
 
-4. Set the **To Email** field to: `{{to_email}}` or your email address
+4. Set the **To Email** field to the address that should receive enrolments, and **Reply To** to `{{email}}`
 5. Copy the **Template ID** (you'll need this later)
 
 ## Step 4: Get Your Public Key

@@ -57,7 +57,6 @@ export function EnrollmentForm() {
         phone: formData.phone,
         email: formData.email,
         message: formData.message || 'Brak dodatkowych informacji',
-        to_email: 'zbaska.karolina@gmail.com', // Recipient email
       };
 
       // Send email using EmailJS
@@ -69,7 +68,7 @@ export function EnrollmentForm() {
       );
 
       toast.success('Dziękujemy za zgłoszenie!', {
-        description: 'Skontaktujemy się z Państwem w ciągu 24 godzin.'
+        description: 'Skontaktujemy się z Państwem wkrótce.'
       });
 
       // Reset form

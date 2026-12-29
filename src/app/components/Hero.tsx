@@ -14,7 +14,7 @@ export function Hero() {
           </h2>
           <p className="text-xl text-gray-700 mb-8">
             Profesjonalna opieka nad dziećmi w ciepłej i bezpiecznej atmosferze. 
-            Zapewniamy rozwój, zabawę i eduakację dla najmłodszych.
+            Zapewniamy rozwój, zabawę i edukację dla najmłodszych.
           </p>
           <button 
             onClick={scrollToForm}

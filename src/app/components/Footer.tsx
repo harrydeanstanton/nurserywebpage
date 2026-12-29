@@ -37,7 +37,7 @@ export function Footer() {
               Tel: +48 123 456 789 | Email: kontakt@cypisek.pl
             </p>
             <p className="text-teal-200 text-sm flex items-center justify-center gap-1">
-              © 2024 Żłobek Cypisek. Stworzone z <Heart className="w-4 h-4 fill-current" /> dla dzieci.
+              © {new Date().getFullYear()} Żłobek Cypisek. Stworzone z <Heart className="w-4 h-4 fill-current" /> dla dzieci.
             </p>
           </div>
         </div>

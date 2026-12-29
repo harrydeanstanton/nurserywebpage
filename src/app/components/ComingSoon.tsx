@@ -13,11 +13,11 @@ export function ComingSoon() {
           <Clock className="w-9 h-9" />
         </div>
 
-        <h1 className="mt-6 text-4xl font-bold text-gray-900">Coming soon</h1>
+        <h1 className="mt-6 text-4xl font-bold text-gray-900">Wkrótce wracamy</h1>
         <p className="mt-4 text-gray-600 leading-relaxed">{message}</p>
 
         <p className="mt-8 text-sm text-gray-500">
-          Thanks for your patience.
+          Dziękujemy za cierpliwość.
         </p>
       </div>
     </div>

@@ -17,7 +17,7 @@ export function Features() {
     {
       icon: Clock,
       title: 'Elastyczne godziny',
-      description: 'Dostosowujemy się do potrzeb rodziców - opieka od 7:00 do 18:00',
+      description: 'Dostosowujemy się do potrzeb rodziców - opieka od 6:30 do 17:00',
       color: 'from-green-500 to-emerald-500'
     }
   ];

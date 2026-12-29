@@ -30,7 +30,7 @@ export function Location() {
               </div>
               <div className="rounded-2xl overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2434.5!2d16.577!3d52.609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47045e3f1b0e8b1f%3A0x1!2sKopernika%204%2C%2064-500%20Szamotu%C5%82y!5e0!3m2!1spl!2spl!4v1635000000000!5m2!1spl!2spl"
+                  src="https://www.google.com/maps?q=ul.+Kopernika+4,+64-500+Szamotu%C5%82y&hl=pl&z=16&output=embed"
                   width="100%"
                   height="350"
                   style={{ border: 0 }}
@@ -59,7 +59,7 @@ export function Location() {
               </div>
               <div className="rounded-2xl overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2434.5!2d16.577!3d52.609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47045e3f1b0e8b1f%3A0x2!2s%C5%81%C4%85kowa%209%2C%2064-500%20Szamotu%C5%82y!5e0!3m2!1spl!2spl!4v1635000000001!5m2!1spl!2spl"
+                  src="https://www.google.com/maps?q=ul.+%C5%81%C4%85kowa+9,+64-500+Szamotu%C5%82y&hl=pl&z=16&output=embed"
                   width="100%"
                   height="350"
                   style={{ border: 0 }}

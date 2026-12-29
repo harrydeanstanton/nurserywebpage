@@ -7,8 +7,7 @@ import react from '@vitejs/plugin-react'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-  // Make asset URLs relative so GitHub Pages project URLs work
-  // (e.g. https://<user>.github.io/<repo>/)
+  // Relative asset URLs, so the build works from any folder on the host
   base: './',
   plugins: [
     // The React and Tailwind plugins are both required for Make, even if

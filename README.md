@@ -1,7 +1,7 @@
 
   # Nursery Web Page Design
 
-  This is a code bundle for Nursery Web Page Design. The original project is available at https://www.figma.com/design/nKweG3zNY0anWjYw0JFElP/Nursery-Web-Page-Design.
+  This is a code bundle for Nursery Web Page.
 
   ## Running the code
 

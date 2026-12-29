@@ -12,7 +12,7 @@ export function Footer() {
           </div>
           
           <p className="text-teal-100 mb-6">
-            Twoje dziecko w dobrych rękach - profesjonalna opieka od 2010 roku
+            Twoje dziecko w dobrych rękach - profesjonalna opieka od 2014 roku
           </p>
           
           <div className="grid md:grid-cols-2 gap-6 mb-6 text-sm">
